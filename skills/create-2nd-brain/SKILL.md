@@ -21,6 +21,8 @@ Start small. Three teammates that run every day are worth more than twelve that 
 
 - **Claude Code** (you can run shell commands and write to `~/.claude/skills/`): build the teammates straight into `~/.claude/skills/` and set up schedules there.
 - **Claude.ai or the desktop chat** (no shell): do the same steps, but hand each teammate back as a zip they upload in Settings > Capabilities > Skills, and put the brain in a Project. Say plainly that scheduled automations work best in Claude Code or the desktop app's Scheduled tasks.
+- **They want one job split across agents in Claude Code** (a strong planner, cheaper workers, a checker; reels call it "god mode"): `references/model-crew.md` has the setup, the real token costs and when it doesn't pay.
+- **They want the team as contacts in a chat app** (text a bot a job from their phone): the build is the same; `references/chat-app-teams.md` compares Grok Bot and the open-source OpenMausBot, with what each really costs and what to switch off.
 
 ## 1. Read what Claude already knows (before asking anything)
 

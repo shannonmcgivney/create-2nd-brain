@@ -59,6 +59,13 @@ Or install the folder as a plugin (it has `.claude-plugin/plugin.json`).
 - Invent facts about your business, customer quotes or results.
 - Read your private email or client files to build a profile. Names, summaries and what you tell it are enough.
 
+## Two extras in the references
+
+- **A Claude Code crew.** One strong model plans, cheaper models do the legwork and a checker signs off. The guide has the setup, the real token costs and when it doesn't pay.
+- **Your team in a chat app.** If you'd rather text a teammate a job from your phone, the guide compares two products that do that, with what each costs and what to switch off.
+
+Ask Claude "set up a model crew" or "can I text my AI team?" and it reads the right one.
+
 ## Works well with
 
 - [Admin Work Sweep](https://github.com/shannonmcgivney/admin-work-sweep): the pipeline teammate this skill installs. Every afternoon it turns email and meetings into pipeline updates, follow-up drafts and next steps on your to-do list.
