@@ -1,11 +1,11 @@
 ---
-name: build-ai-team
-description: Sets up a business owner's first AI team - a shared brain they can reach from any device plus 3 to 5 Claude "teammates" (skills), each with its own specialty, clear inputs, a "done means" and safe limits - built from what Claude already knows (memory, CLAUDE.md, brand files, connected tools) and a short interview about their biggest problem, the tools they already use and what should run on its own. Recommends scheduled automations by default - pipeline tracking from email and meetings, next steps added to their task board with due dates, follow-up drafts, a morning brief - and turns any recurring search (leads, grants, RFPs, partners, press) into a sweep that reports a scored digest. Use when someone says "build my AI team", "set up my agents", "I want Claude to run parts of my business", "what should I automate", "give me AI employees", "where do I start with skills", "track my pipeline", "build me a sweep", or is new to skills and wants a team, even if they don't say "team".
+name: create-2nd-brain
+description: Creates a business owner's 2nd brain and the AI team that works from it - one shared brain page they can reach from any device, plus 3 to 5 Claude "teammates" (skills), each with its own specialty, clear inputs, a "done means" and safe limits - built from what Claude already knows (memory, CLAUDE.md, brand files, connected tools) and a short interview about their biggest problem, the tools they already use and what should run on its own. Recommends scheduled automations by default - pipeline tracking from email and meetings, next steps added to their task board with due dates, follow-up drafts, a morning brief - and turns any recurring search (leads, grants, RFPs, partners, press) into a sweep that reports a scored digest. Use when someone says "create my 2nd brain", "build my second brain", "build my AI team", "set up my agents", "I want Claude to run parts of my business", "what should I automate", "track my pipeline", "build me a sweep", or is new to skills and wants a team, even if they don't say "team".
 ---
 
-# Build your AI team
+# Create a 2nd brain
 
-This sets up someone's first AI team the way a good manager would hire one: learn the business, find the biggest problem, see which tools the work already happens in, then hire a few specialists to solve that problem inside those tools, with as much of it as possible running on a schedule. Each teammate is a Claude skill with one specialty. They all read one shared brain, so nobody has to re-explain the business.
+This gives a business owner a 2nd brain: one page that holds what the business sells, to whom, in what voice and with which tools, kept where they already record their notes. Then it sets up a small AI team that reads that brain before doing anything, so nobody has to re-explain the business. It works the way a good manager would hire: learn the business, find the biggest problem, see which tools the work already happens in, then hire a few specialists to solve that problem inside those tools, with as much of it as possible running on a schedule. Each teammate is a Claude skill with one specialty. They all read one shared brain, so nobody has to re-explain the business.
 
 The finished team is:
 - **The brain:** one page every teammate reads first (what they sell, to whom, the problem we're solving, voice, brand, tools, rules). It lives somewhere the owner can reach from their phone, plus a local copy for scheduled runs.
@@ -15,7 +15,7 @@ The finished team is:
 
 Start small. Three teammates that run every day are worth more than twelve that never get used.
 
-`T=~/.claude/skills/build-ai-team` below. Keep the person's team files in `~/ai-team/` unless they name another folder. Keep that folder out of cloud-synced Desktop and Documents folders, because sync tools can copy a file while a script is still writing it. (Only the brain needs to travel. Step 4 covers how.)
+`T=~/.claude/skills/create-2nd-brain` below. Keep the person's team files in `~/ai-team/` unless they name another folder. Keep that folder out of cloud-synced Desktop and Documents folders, because sync tools can copy a file while a script is still writing it. (Only the brain needs to travel. Step 4 covers how.)
 
 ## 0. Where you're running
 
@@ -54,7 +54,7 @@ Use `references/teammate-catalog.md`. It's organized by specialty (Pipeline, Fol
 - **Each teammate is a specialist.** It owns one specialty, the way a person on a small team would: the pipeline person, the follow-up person, the researcher. A specialty can hold one or two closely related jobs. Name the teammate for its specialty ("Pipeline", "Follow-ups") or give it a person's name if the owner likes that.
 - **Start with the biggest problem.** The first two teammates should go straight at it. Every teammate must either help solve it or clear admin out of the way so the owner can work on it. If you can't say which, cut it.
 - **Suggest the admin you spotted** in step 1 when it fits, as part of a specialty (inbox triage, invoice chasing, onboarding).
-- **Recommend the pipeline loop** to anyone who sells anything, even if their problem sounds different. Deals mostly die from a forgotten next step. Use the ready-made **Pipeline Sweep** skill (github.com/shannonmcgivney/pipeline-sweep) as the Pipeline teammate: one scheduled run covers the pipeline keeper, next-step tracker, follow-up drafter and meeting follow-up from the catalog. Write those from scratch only if the owner can't install it.
+- **Recommend the pipeline loop** to anyone who sells anything, even if their problem sounds different. Deals mostly die from a forgotten next step. Use the ready-made **Admin Work Sweep** skill (github.com/shannonmcgivney/admin-work-sweep) as the Pipeline teammate: one scheduled run covers the pipeline keeper, next-step tracker, follow-up drafter and meeting follow-up from the catalog. Write those from scratch only if the owner can't install it.
 - **Schedule by default.** Give each teammate the recommended schedule from the catalog. Anything that has to be asked for every time is easy to forget.
 - **One owner per place.** Only one specialty writes to the pipeline, one to each board or page. The others hand their output to it.
 - **Set autonomy from `references/autonomy.md`.** Every teammate starts at level 1 (drafts only) or level 2 (organizes in their apps and reports: tasks, due dates, calendar holds, pipeline updates). Nothing sends, posts, pays, books meetings with others or deletes on its own at first.
@@ -64,23 +64,23 @@ Show the roster as a table: teammate, specialty, its job in one line, when it ru
 ## 4. Build it
 
 1. **The brain:** fill `assets/brain-template.md` from `context.md` and the interview. Keep it to one page. It must be reachable from their phone and claude.ai, not only this computer, so place it the way `references/tool-stack.md` says:
-   - **They use Notion, Google Docs, Craft or Obsidian:** the main copy is a page there named "AI Team Brain", read through its connector.
+   - **They use Notion, Google Docs, Craft or Obsidian:** the main copy is a page there named "2nd Brain", read through its connector.
    - **They don't use a notes app:** the main copy goes in a **Claude Project** named for the business (in the Project instructions, or as a Project file). Projects sync to the Claude phone app and claude.ai. Give them the steps, or create it if you have a tool for that.
    - **Always:** save `~/ai-team/BRAIN.md` too, with a line at the top saying where the main copy lives. Scheduled teammates read the local copy. Update both copies together whenever a core fact changes.
 
    In Claude Code, also add a line to `~/.claude/CLAUDE.md` saying business sessions should read the brain first (ask before you edit that file). Fill in the brain's **Tools** section: which app is the task board, how tasks and due dates are added, which calendar, where the pipeline lives and where results go. Every teammate follows it.
-2. **The Pipeline teammate (Pipeline Sweep):** install it instead of writing one. In Claude Code:
+2. **The Pipeline teammate (Admin Work Sweep):** install it instead of writing one. In Claude Code:
    ```bash
-   git clone https://github.com/shannonmcgivney/pipeline-sweep.git /tmp/pipeline-sweep && cp -R /tmp/pipeline-sweep/skills/pipeline-sweep ~/.claude/skills/
+   git clone https://github.com/shannonmcgivney/admin-work-sweep.git /tmp/admin-work-sweep && cp -R /tmp/admin-work-sweep/skills/admin-work-sweep ~/.claude/skills/
    ```
-   In Claude.ai, give them the download link (https://github.com/shannonmcgivney/pipeline-sweep/releases/latest/download/pipeline-sweep.zip) and the upload steps. Then write its config at `~/.claude/pipeline-sweep/config.md` from its `assets/config-template.md`, filled from the brain and the interview (inbox, CRM and its stages, meeting tool, booking link, days of silence before a nudge, offers file, to-do app and projects), so its first run doesn't ask the owner the same questions again. Its own rules already cover reading the business facts, never sending and never deleting, so it doesn't need the teammate template.
+   In Claude.ai, give them the download link (https://github.com/shannonmcgivney/admin-work-sweep/releases/latest/download/admin-work-sweep.zip) and the upload steps. Then write its config ("Admin Sweep Config", kept in the sweep home its SKILL.md describes, which is their notes app by default) from its `assets/config-template.md`, filled from the brain and the interview (inbox, CRM and its stages, meeting tool, booking link, days of silence before a nudge, offers file, to-do app and projects), so its first run doesn't ask the owner the same questions again. Its own rules already cover reading the business facts, never sending and never deleting, so it doesn't need the teammate template.
 3. **Each other teammate:** copy `assets/teammate-template.md` to `~/.claude/skills/<teammate-name>/SKILL.md` and fill it in, including its **Specialty**. Write the description so it triggers on the words the owner actually uses ("where are my deals", "who needs a follow-up", "chase my invoices"). Every teammate reads the brain first, lists what it must never do, and ends with a "done means" line someone could check.
 4. **Each sweep:** follow `references/sweep-pattern.md`. It sets up a data folder, a scoring rubric written from their own definition of a great find, and the shared ledger script:
    ```bash
    python3 $T/scripts/sweep_ledger.py init --dir ~/ai-team/sweeps/<name> --title "<Sweep name>" --key org,title
    ```
 5. **`TEAM.md`:** fill `assets/team-template.md` with the roster and the daily run order.
-6. **Check the team** (leave Pipeline Sweep out; the check is for teammates you wrote):
+6. **Check the team** (leave Admin Work Sweep out; the check is for teammates you wrote):
    ```bash
    python3 $T/scripts/check_team.py ~/.claude/skills/<teammate-1> ~/.claude/skills/<teammate-2> ...
    ```
@@ -90,7 +90,7 @@ In Claude.ai, zip each teammate folder (`<name>/SKILL.md` at the top of the zip)
 
 ## 5. Test each one with real work
 
-Run every teammate once, right now, on something real: "run my pipeline sweep" on this week's lead emails and calls, yesterday's call for meeting follow-up, a live sweep. Show the owner the output: the updated pipeline rows, the tasks and due dates on their board, the drafts in their inbox. Ask what's wrong and fix the skill, not just this one output. A teammate nobody has seen work is a teammate nobody will trust.
+Run every teammate once, right now, on something real: "run my admin sweep" on this week's lead emails and calls, yesterday's call for meeting follow-up, a live sweep. Show the owner the output: the updated pipeline rows, the tasks and due dates on their board, the drafts in their inbox. Ask what's wrong and fix the skill, not just this one output. A teammate nobody has seen work is a teammate nobody will trust.
 
 For a sweep, the first run should find real items with working links, or say clearly that nothing passed and what it checked. An empty first run is fine. Invented leads are not.
 
@@ -98,7 +98,7 @@ For a sweep, the first run should find real items with working links, or say cle
 
 Go through each scheduled teammate from the roster and recommend its schedule. Creating a schedule is a standing change on their computer, so get a clear yes for each one, then create it (Claude desktop: Scheduled; Claude Code: a scheduled task or routine; or their own scheduler). Tell them it runs only while the computer is awake, and how to pause it.
 
-Order the runs so each one feeds the next (see `references/autonomy.md`): pipeline and sweeps first, then follow-up drafts, then the morning brief that sums it all up. Pipeline Sweep does the pipeline, next steps and follow-up drafts in one run; its own `references/schedule.md` suggests late afternoon after the last call, so the next morning's brief can pick up its summary. Anything left on demand should be something they'll naturally ask for.
+Order the runs so each one feeds the next (see `references/autonomy.md`): pipeline and sweeps first, then follow-up drafts, then the morning brief that sums it all up. Admin Work Sweep does the pipeline, next steps and follow-up drafts in one run; its own `references/schedule.md` suggests late afternoon after the last call, so the next morning's brief can pick up its summary. Anything left on demand should be something they'll naturally ask for.
 
 Explain the promotion ladder in `references/autonomy.md`: after about five clean runs at one level, the owner can choose to move a teammate up. Never move a teammate up yourself.
 

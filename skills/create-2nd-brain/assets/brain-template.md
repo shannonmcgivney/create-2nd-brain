@@ -1,4 +1,4 @@
-# <Business name>: AI Team Brain
+# <Business name>: 2nd Brain
 
 Every teammate reads this first. Keep it to one page. When a fact here changes (a price, an offer, a tool), update it the same day.
 Main copy: <link to the Notion / Docs / Craft page, or "the <business> Project in Claude">. This file is the local copy for scheduled runs. Update both together.

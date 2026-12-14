@@ -1,7 +1,7 @@
 {
-  "name": "build-ai-team",
-  "version": "1.2.0",
-  "description": "Sets up a business owner's first AI team: a shared brain reachable from any device and 3 to 5 Claude teammates, each owning one specialty, built around their biggest problem and the tools they already use, with scheduled automations like pipeline tracking, follow-ups and sweeps.",
+  "name": "create-2nd-brain",
+  "version": "2.0.0",
+  "description": "Creates a business owner's 2nd brain: one shared page reachable from any device, plus 3 to 5 Claude teammates that work from it, each owning one specialty, built around their biggest problem and the tools they already use, with scheduled automations like the admin work sweep, follow-ups and finder sweeps.",
   "author": {
     "name": "McGivney Media",
     "email": "shannon@mcgivneymedia.com"

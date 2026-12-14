@@ -32,7 +32,7 @@ The last row matters most. A digest delivered somewhere the owner already looks 
 
 **The brain (the one-page business profile) has to be reachable everywhere they use Claude.** A file in `~/ai-team/` only exists on that one computer. Claude on their phone, on claude.ai in a browser, or in a cloud session can't see it. So the brain always gets a copy that travels:
 
-- **They already keep their business in Notion, Google Docs, Craft or Obsidian** (with sync) → the main copy is a page there named "AI Team Brain", connected to Claude. The phone app and claude.ai read it through the same connector.
+- **They already keep their business in Notion, Google Docs, Craft or Obsidian** (with sync) → the main copy is a page there named "2nd Brain", connected to Claude. The phone app and claude.ai read it through the same connector.
 - **They don't use a notes app** → put the brain in a **Claude Project**: create a Project named for the business and paste the brain into its instructions (or add `BRAIN.md` as a Project file). Projects sync to the Claude phone app and claude.ai, so any chat started in that Project knows the business. This is the default for people with no notes app, because it needs no new tool. If they'd rather have a page they can edit by hand, a free Google Doc connected through Google Drive works too.
 - **Either way, keep `~/ai-team/BRAIN.md` on the computer** as a working copy that scheduled teammates read (it's fast and works offline), with a line at the top saying where the main copy lives.
 - **One source of truth.** When a core fact changes (a price, an offer, a tool), update the main copy and the local copy in the same session. The weekly review checks they still match.
@@ -40,7 +40,7 @@ The last row matters most. A digest delivered somewhere the owner already looks 
 
 Don't put the whole `~/ai-team/` folder in a cloud-synced folder to make it portable. Sweep ledgers are written by scripts, and sync tools can copy a file halfway through a write. Only the brain needs to travel.
 
-Tell the owner plainly: "On your phone, start chats inside the <business> Project (or ask Claude to read your AI Team Brain page) so it knows your business."
+Tell the owner plainly: "On your phone, start chats inside the <business> Project (or ask Claude to read your 2nd Brain page) so it knows your business."
 
 **Tasks teammates create:** they go to the to-do list the owner named, through its connector. If it isn't connected yet, the teammate writes them to a `## For you` list at the top of its output and says which app they belong in. Once the connector is added, switch the teammate over. Never set up a second to-do list.
 
@@ -57,7 +57,7 @@ Fill the **Tools** section of the brain like this, so every teammate follows the
 ```
 ## Tools
 - To-do list: Notion "Tasks" database (connected). Add tasks with a due date and the tag "AI team".
-- Notes and the brain: Notion page "AI Team Brain" (connected); local copy ~/ai-team/BRAIN.md
+- Notes and the brain: Notion page "2nd Brain" (connected); local copy ~/ai-team/BRAIN.md
 - Files: Google Drive (connected), folder "Business"
 - Email and calendar: Gmail, Google Calendar (connected). Drafts only.
 - Pipeline: spreadsheet "Leads 2027" in Drive

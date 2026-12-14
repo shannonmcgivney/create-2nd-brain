@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ledger for any pipeline sweep: remembers every find, skips repeats, writes the dated digest.
+"""Ledger for any finder sweep: remembers every find, skips repeats, writes the dated digest.
 
   sweep_ledger.py init   --dir DIR --title "Grant sweep" [--key org,title]
   sweep_ledger.py add    --dir DIR --file finds.json      # prints only the new ones

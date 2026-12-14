@@ -1,4 +1,4 @@
-# The pipeline sweep pattern
+# The finder sweep pattern
 
 A sweep is a teammate that looks for something on a schedule and reports only what's new and worth the owner's time. It's the teammate most likely to run on its own every day, so it has to be trustworthy: real finds with real links, nothing reported twice, and an empty day reported as empty.
 
@@ -16,7 +16,7 @@ Every sweep runs the same six steps:
 ### 1. Make the data folder
 
 ```bash
-python3 ~/.claude/skills/build-ai-team/scripts/sweep_ledger.py init \
+python3 ~/.claude/skills/create-2nd-brain/scripts/sweep_ledger.py init \
   --dir ~/ai-team/sweeps/<name> --title "<Sweep name>" --key org,title
 ```
 
@@ -61,10 +61,10 @@ A short list in order: the best two or three places first, then the wider search
 Use the teammate template. The body is the six steps above, pointing at the four files, with these commands:
 
 ```bash
-python3 ~/.claude/skills/build-ai-team/scripts/sweep_ledger.py status --dir ~/ai-team/sweeps/<name>
-python3 ~/.claude/skills/build-ai-team/scripts/sweep_ledger.py add --dir ~/ai-team/sweeps/<name> --file /path/to/finds.json
-python3 ~/.claude/skills/build-ai-team/scripts/sweep_ledger.py digest --dir ~/ai-team/sweeps/<name>
-python3 ~/.claude/skills/build-ai-team/scripts/sweep_ledger.py mark --dir ~/ai-team/sweeps/<name> --match "<org or title>" --stage contacted
+python3 ~/.claude/skills/create-2nd-brain/scripts/sweep_ledger.py status --dir ~/ai-team/sweeps/<name>
+python3 ~/.claude/skills/create-2nd-brain/scripts/sweep_ledger.py add --dir ~/ai-team/sweeps/<name> --file /path/to/finds.json
+python3 ~/.claude/skills/create-2nd-brain/scripts/sweep_ledger.py digest --dir ~/ai-team/sweeps/<name>
+python3 ~/.claude/skills/create-2nd-brain/scripts/sweep_ledger.py mark --dir ~/ai-team/sweeps/<name> --match "<org or title>" --stage contacted
 ```
 
 A find is a JSON object: `title`, `org`, `url`, `score`, `why_fits`, `whats_thin`, `next_step`, plus any extra fields the owner wants (`deadline`, `budget`, `location`). A rejected find carries `drop_reason` instead of a score. `title` and `org` (or whatever `--key` names) are required, plus `url` or `drop_reason`.
